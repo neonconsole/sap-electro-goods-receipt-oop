@@ -1,0 +1,16 @@
+CLASS zkof6_cl_order_status DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+    CONSTANTS completed TYPE zkof6_order_status VALUE 'COMPLETED'.
+    CONSTANTS partial TYPE zkof6_order_status VALUE 'PARTIAL'.
+    CONSTANTS new TYPE zkof6_order_status VALUE 'NEW'.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+CLASS zkof6_cl_order_status IMPLEMENTATION.
+ENDCLASS.

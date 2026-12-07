@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZKOF6_EW_MSG</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Electric warehouse goods receipt message class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Order does not exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>You need to apply order first</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Product does not belong to the order or does not exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Product validated successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>You need to check current item first</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Item quantity must be higher than zero</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Added item quantity is higher than remaining item quantity</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Item added successfully. Submit the receipt to save the data</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Order is already completed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>You need to add items to the receipt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Receipt ID interval not found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Receipt ID interval overflown</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Error during receipt ID generation</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Receipt posted successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Error during setting a lock</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Error calling maintenance view</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>An error occurred during fetching help list</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>There are no products assigned to this order</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Order is currently locked by another user</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Enter product ID or name</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>An error occurred while posting the receipt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Cannot exclude every order status simultaneously</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Select one order</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZKOF6_EW_MSG</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Empty orders list for given filters</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
