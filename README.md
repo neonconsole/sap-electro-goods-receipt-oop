@@ -2,6 +2,8 @@
 
 An application for receiving goods in an electrical warehouse against existing purchase orders. It started as a classic procedural ABAP program and was refactored into object-oriented ABAP as the final project of an OO ABAP course. A single order can be received in several deliveries, and the application updates the order status after each receipt.
 
+The original procedural version of the application is available in the repository [sap-electro-goods-receipt](https://github.com/neonconsole/sap-electro-goods-receipt).
+
 ## What the application does
 
 The user selects an order, enters the products and quantities that actually arrived, and submits the receipt. Before anything is saved, the application checks that the product belongs to the order, that the quantity is greater than zero and that it does not exceed the quantity still outstanding. If the order is received in parts, its status is PARTIAL until the whole quantity has arrived, and then it changes to COMPLETED.
